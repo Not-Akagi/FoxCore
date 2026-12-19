@@ -2,8 +2,8 @@
 VERSION = 6
 PATCHLEVEL = 12
 SUBLEVEL = 123
-EXTRAVERSION =
-NAME = Baby Opossum Posse
+EXTRAVERSION = -kitsune
+NAME = The Start of Something Heinous, trust me.
 
 # *DOCUMENTATION*
 # To see a list of typical targets execute "make help"
